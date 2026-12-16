@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="/css/student-login.css">
+    <title>Student Login & Registration</title>
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form onsubmit="registerStudent(event)">
+                <h1>Create Account</h1>
+                <span>register with your student details</span>
+                <input type="text" id="regFullName" placeholder="Full Name" required>
+                <input type="email" id="regEmail" placeholder="College Email" required>
+                <input type="password" id="regPassword" placeholder="Password (min 6 chars)" minlength="6" required>
+                <div class="form-row">
+                    <input type="text" id="regPhone" placeholder="Phone Number" required>
+                    <input type="text" id="regRollNumber" placeholder="Roll Number" required>
+                </div>
+                <div class="form-row">
+                    <input type="text" id="regCourse" placeholder="Course (e.g. B.Tech)" required>
+                    <input type="text" id="regBranch" placeholder="Branch (e.g. CSE)" required>
+                </div>
+                <input type="text" id="regSemester" placeholder="Semester (e.g. 6th)" required>
+                <p id="registerError" class="auth-error"></p>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+        <div class="form-container sign-in">
+            <form onsubmit="login(event)">
+                <h1>Sign In</h1>
+
+                <div class="social-icons">
+                    <a href="/pages/index.html" class="icon" title="Back to Portal"><i class="fa-solid fa-house"></i></a>
+                </div>
+
+                <span>use your email and password</span>
+
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+
+                <p id="loginError" class="auth-error"></p>
+
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Enter your personal details to use all of site features</p>
+                    <button class="hidden" id="login" type="button">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Register with your personal details to use all of site features</p>
+                    <button class="hidden" id="register" type="button">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/student-login.js"></script>
+
+</body>
+
+</html>

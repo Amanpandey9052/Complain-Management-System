@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Solver Dashboard</title>
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<div class="header">
+  <h2 id="solverGreeting"></h2>
+</div>
+
+<div class="container">
+  <div class="sidebar">
+    <button onclick="showSolverOverview()">Dashboard Home</button>
+    <button onclick="showAssigned()">Assigned Complaints</button>
+    <button onclick="showSolverHistory()">Complaint History</button>
+    <button onclick="logout('/pages/solver-login.html')">Logout</button>
+  </div>
+
+  <div class="content">
+    <div id="contentArea" class="content-box">
+      <h3>Welcome Solver</h3>
+    </div>
+  </div>
+</div>
+
+<script src="/js/utils.js"></script>
+<script src="/js/solver-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="/css/solver-login.css">
+    <title>Solver Login</title>
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form onsubmit="solverRegisterNotice(event)">
+                <h1>Staff Access</h1>
+                <span>Solver accounts are created by Admin</span>
+                <p style="font-size: 12px; text-align: center; margin: 12px 0;">
+                    For security, staff accounts (Electrician, Plumber, Caretaker, Warden) are provisioned by the system administrator.
+                </p>
+                <button type="submit">Request Info</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in">
+            <form onsubmit="solverLogin(event)">
+                <h1>Sign In</h1>
+
+                <span>use your staff email and password</span>
+
+                <input type="email" id="loginEmail" placeholder="Staff Email" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+
+                <p id="solverLoginError" style="color:#b91c1c; font-size:12px; margin:6px 0;"></p>
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Sign in with your assigned staff account to manage complaints</p>
+                    <button class="hidden" id="login" type="button">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Sir/Ma'am!</h1>
+                    <p>Need a solver account? Contact your campus administrator</p>
+                    <button class="hidden" id="register" type="button">Staff Info</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/solver-login.js"></script>
+</body>
+
+</html>

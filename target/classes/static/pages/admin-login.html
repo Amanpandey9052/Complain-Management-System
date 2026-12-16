@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="/css/student-login.css">
+    <title>Admin Login</title>
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form onsubmit="adminRegisterNotice(event)">
+                <h1>Admin Access</h1>
+                <span>Restricted Administrator Portal</span>
+                <p style="font-size: 12px; text-align: center; margin: 12px 0;">
+                    Administrator accounts are managed internally and cannot be created via public registration.
+                </p>
+                <button type="submit">Back to Sign In</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in">
+            <form onsubmit="adminLogin(event)">
+                <h1>Admin Sign In</h1>
+
+                <div class="social-icons">
+                    <a href="/pages/index.html" class="icon" title="Back to Portal"><i class="fa-solid fa-house"></i></a>
+                </div>
+
+                <span>use your administrator email and password</span>
+
+                <input type="email" id="adminEmail" placeholder="Email" required>
+                <input type="password" id="adminPassword" placeholder="Password" required>
+
+                <p id="adminLoginError" class="auth-error"></p>
+
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Sign in with your administrator credentials</p>
+                    <button class="hidden" id="login" type="button">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Admin!</h1>
+                    <p>Campus Complaint Management Administration Portal</p>
+                    <button class="hidden" id="register" type="button">Admin Info</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/utils.js"></script>
+    <script src="/js/admin-login1.js"></script>
+    <script src="/js/admin-login.js"></script>
+
+</body>
+
+</html>

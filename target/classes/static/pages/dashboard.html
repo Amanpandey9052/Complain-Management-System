@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<div class="header">
+  <h2 id="greeting"></h2>
+</div>
+
+<div class="container">
+  <div class="sidebar">
+    <button onclick="showOverview()">Dashboard Home</button>
+    <button onclick="showProfile()">Your Profile</button>
+    <button onclick="showRegister()">Register New Complaint</button>
+    <button onclick="showStatus()">Current Status</button>
+    <button onclick="showHistory()">Your History</button>
+    <button onclick="logout('/pages/student-login.html')">Logout</button>
+  </div>
+
+  <div class="content">
+      <div id="contentArea" class="content-box">
+          <h3>Welcome to Dashboard</h3>
+      </div>
+  </div>
+</div>
+
+<script src="/js/utils.js"></script>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

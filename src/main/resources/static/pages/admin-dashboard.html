@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<div class="header">
+  <h2 id="adminGreeting"></h2>
+</div>
+
+<div class="container">
+  <div class="sidebar">
+    <button onclick="showAdminOverview()">Overview &amp; Stats</button>
+    <button onclick="showAllComplaints()">All Complaints</button>
+    <button onclick="showUsersManagement()">Users &amp; Solvers</button>
+    <button onclick="showLocationsAndCategories()">Locations &amp; Categories</button>
+    <button onclick="logout('/pages/index.html')">Logout</button>
+  </div>
+
+  <div class="content">
+      <div id="contentArea" class="content-box">
+          <h3>Welcome Admin</h3>
+      </div>
+  </div>
+</div>
+
+<script src="/js/utils.js"></script>
+<script src="/js/admin-dashboard.js"></script>
+</body>
+</html>
