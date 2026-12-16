@@ -1,4 +1,4 @@
-# AI-Powered College Complaint Management System
+# College Complaint Management System
 
 Full-stack **College Complaint Management System** built with **Java 17**, **Spring Boot 3.2**, **Spring Security**, **Spring Data JPA / Hibernate**, **MySQL**, and the integrated **HTML5 / CSS3 / JavaScript (Fetch API)** frontend.
 
