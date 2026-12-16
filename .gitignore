@@ -1,1 +1,15 @@
 /.metadata/
+
+# Environment variables and secrets
+.env
+
+# Maven build files
+target/
+
+# Eclipse files
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
